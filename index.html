@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       SEO + SOCIAL META
+       ============================================================ -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nyra — AI Data Automation Platform</title>
+  <meta name="description" content="Nyra is the AI control plane for modern data teams: composable pipelines, live metrics, semantic search, and auto-healing ops." />
+  <meta name="theme-color" content="#172B36" />
+  <link rel="canonical" href="/" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nyra" />
+  <meta property="og:title" content="Nyra — AI Data Automation Platform" />
+  <meta property="og:description" content="The AI control plane for modern data teams." />
+  <meta property="og:url" content="/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nyra — AI Data Automation Platform" />
+  <meta name="twitter:description" content="The AI control plane for modern data teams." />
+
+  <!-- JSON-LD structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Nyra",
+    "url": "/",
+    "description": "AI control plane for modern data teams."
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Prevent dark-mode flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a href="#main" class="mp-skip">Skip to content</a>
+
+  <!-- ============================================================
+       HEADER / NAVIGATION
+       ============================================================ -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Nyra home">
+        <span class="brand-mark">N</span>
+        <span class="brand-text">NYRA</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#proof">Customers</a>
+        <a href="#docs">Docs</a>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <a href="#pricing" class="btn btn-primary btn-sm">Get started</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section id="top" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="chip"><span class="chip-dot"></span> v3.0 · MP025 release</span>
+          <h1 class="hero-title">
+            Automate the<br />
+            <span class="accent-text">unautomatable</span> data.
+          </h1>
+          <p class="hero-sub">
+            Nyra is the AI control plane for modern data teams. Pipelines, governance, and signal — composed, not configured.
+          </p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">Start free →</a>
+            <a href="#features" class="btn btn-outline">See the platform</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>98ms</dt><dd>p99 latency</dd></div>
+            <div><dt>6.4B</dt><dd>events / day</dd></div>
+            <div><dt>99.99%</dt><dd>platform SLA</dd></div>
+          </dl>
+        </div>
+
+        <!-- Terminal pipeline visual -->
+        <div class="terminal" aria-hidden="true">
+          <div class="term-bar">
+            <span class="dot dot-r"></span>
+            <span class="dot dot-y"></span>
+            <span class="dot dot-g"></span>
+            <span class="term-title">~ nyra pipeline · live</span>
+          </div>
+          <div class="term-body">
+            <p class="term-prompt">&gt; nyra deploy pipeline.yaml</p>
+            <ul class="term-log">
+              <li><span class="ok">✓</span> Parsed 6 stages <span class="ms">[42ms]</span></li>
+              <li><span class="ok">✓</span> Validated schema drift <span class="ms">[11ms]</span></li>
+              <li><span class="ok">✓</span> Compiled to edge runtime <span class="ms">[88ms]</span></li>
+              <li><span class="ok">✓</span> Routed via warm pool <span class="ms">[12ms]</span></li>
+            </ul>
+            <div class="term-stats">
+              <div class="row"><span class="k">events/s</span><span class="bar"><i style="width:92%"></i></span><span class="v">82,431</span></div>
+              <div class="row"><span class="k">p95 ms</span><span class="bar"><i style="width:38%"></i></span><span class="v">27</span></div>
+              <div class="row"><span class="k">cost/1k</span><span class="bar"><i style="width:18%"></i></span><span class="v">$0.004</span></div>
+            </div>
+            <div class="term-stages">
+              <div class="row"><span class="k">INGEST</span><span class="bar bar-accent"><i style="width:92%"></i></span><span class="v">92%</span></div>
+              <div class="row"><span class="k">ROUTE</span><span class="bar bar-accent"><i style="width:78%"></i></span><span class="v">78%</span></div>
+              <div class="row"><span class="k">GOVERN</span><span class="bar bar-accent"><i style="width:64%"></i></span><span class="v">64%</span></div>
+              <div class="row"><span class="k">SERVE</span><span class="bar bar-accent"><i style="width:88%"></i></span><span class="v">88%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LOGO BAR
+         ============================================================ -->
+    <section class="logo-bar" aria-label="Trusted by">
+      <div class="container logo-bar-inner">
+        <span class="eyebrow">Trusted by data teams at</span>
+        <div class="logos">
+          <span>Helios</span><span>Arcadia</span><span>Northwind</span>
+          <span>Lumen</span><span>Vector</span><span>Mercury</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRODUCT DEMO ("See it in action")
+         ============================================================ -->
+    <section class="demo" aria-labelledby="demo-title">
+      <div class="container demo-grid">
+        <div class="demo-pitch">
+          <span class="chip chip-solid">▶ See it in action</span>
+          <h2 id="demo-title">The AI platform <span class="accent-text">built for builders.</span></h2>
+          <p>See how Nyra helps teams build, test, and deploy AI pipelines in minutes — not months. One DSL, every connector, zero on-call pages.</p>
+          <button class="btn btn-accent" type="button">
+            <span class="play">▶</span> Play 1-min demo
+          </button>
+        </div>
+        <div class="demo-canvas">
+          <div class="term-bar">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <span class="term-title">nyra · conversational agent</span>
+            <span class="term-live">LIVE</span>
+          </div>
+          <div class="agent-grid">
+            <ol class="agent-list">
+              <li><span class="d d-mint"></span><span class="ix">01</span> Intent</li>
+              <li><span class="d d-mint"></span><span class="ix">02</span> Retrieve</li>
+              <li><span class="d d-forsythia"></span><span class="ix">03</span> Reason</li>
+              <li><span class="d d-saffron"></span><span class="ix">04</span> Tool call</li>
+              <li><span class="d d-mint"></span><span class="ix">05</span> Validate</li>
+              <li><span class="d d-forsythia"></span><span class="ix">06</span> Respond</li>
+            </ol>
+            <div class="agent-graph">
+              <span class="g-label">Conversational Agent</span>
+              <span class="node node-mint nw">● User input</span>
+              <span class="node node-saffron ne">● Memory</span>
+              <span class="node node-mint sw">● Retriever</span>
+              <span class="node node-forsythia se">● Response</span>
+              <span class="node-center">▶</span>
+              <svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <g stroke="rgba(241,246,244,.25)" stroke-width=".3" stroke-dasharray="1 1" fill="none">
+                  <line x1="18" y1="18" x2="50" y2="50" />
+                  <line x1="82" y1="18" x2="50" y2="50" />
+                  <line x1="18" y1="82" x2="50" y2="50" />
+                  <line x1="82" y1="82" x2="50" y2="50" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FEATURES — Bento grid (desktop) / Accordion (mobile)
+         ============================================================ -->
+    <section id="features" class="features" aria-labelledby="features-title">
+      <div class="container">
+        <span class="eyebrow">/ features.grid</span>
+        <h2 id="features-title">A control plane, not a checklist</h2>
+        <p class="lede">Six primitives that fold into one another. Bento on desktop, accordion in your pocket.</p>
+
+        <!-- Desktop bento -->
+        <div class="bento" role="list">
+          <button class="card span-2x2 is-active" data-feat="pipelines" role="listitem">
+            <div class="card-head"><span class="ico">▣</span><span class="ix">/01</span></div>
+            <h3>Composable Pipelines</h3>
+            <p class="blurb">Drag, wire, deploy.</p>
+            <p class="detail">Build typed pipelines from 200+ connectors. Versioned, branchable, replayable in one click.</p>
+          </button>
+          <button class="card" data-feat="metrics" role="listitem">
+            <div class="card-head"><span class="ico">◐</span><span class="ix">/02</span></div>
+            <h3>Live Metrics</h3>
+            <p class="blurb">P99 in real time.</p>
+            <p class="detail">Sub-second p99 dashboards and anomaly alerts.</p>
+          </button>
+          <button class="card" data-feat="search" role="listitem">
+            <div class="card-head"><span class="ico">⌕</span><span class="ix">/03</span></div>
+            <h3>Semantic Search</h3>
+            <p class="blurb">Ask your warehouse.</p>
+            <p class="detail">Native vector index across every connector.</p>
+          </button>
+          <button class="card span-1x2" data-feat="ops" role="listitem">
+            <div class="card-head"><span class="ico">↻</span><span class="ix">/04</span></div>
+            <h3>Auto-Healing Ops</h3>
+            <p class="blurb">Self-recovering jobs.</p>
+            <p class="detail">Backoff, region-route, autopostmortem.</p>
+          </button>
+          <button class="card span-2x1" data-feat="rules" role="listitem">
+            <div class="card-head"><span class="ico">⚙</span><span class="ix">/05</span></div>
+            <h3>Policy Engine</h3>
+            <p class="blurb">Governance as code.</p>
+            <p class="detail">Row-level policies, audit logs, PII shielding at the edge.</p>
+          </button>
+          <button class="card" data-feat="growth" role="listitem">
+            <div class="card-head"><span class="ico">↗</span><span class="ix">/06</span></div>
+            <h3>Growth Signals</h3>
+            <p class="blurb">Revenue ↔ data.</p>
+            <p class="detail">Attribution + cohort models wired to your CDP.</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRICING MATRIX (currency + billing cycle)
+         ============================================================ -->
+    <section id="pricing" class="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <span class="eyebrow">/ pricing.matrix</span>
+        <h2 id="pricing-title">Pricing that scales with signal</h2>
+        <p class="lede">Switch currency and billing cycle. Annual saves 20%.</p>
+
+        <div class="pricing-controls" role="group" aria-label="Pricing controls">
+          <div class="seg" role="tablist" aria-label="Currency">
+            <button class="seg-btn is-on" data-cur="USD" role="tab" aria-selected="true">USD $</button>
+            <button class="seg-btn" data-cur="EUR" role="tab" aria-selected="false">EUR €</button>
+            <button class="seg-btn" data-cur="INR" role="tab" aria-selected="false">INR ₹</button>
+          </div>
+          <div class="seg" role="tablist" aria-label="Billing">
+            <button class="seg-btn is-on" data-cycle="monthly" role="tab" aria-selected="true">Monthly</button>
+            <button class="seg-btn" data-cycle="annual" role="tab" aria-selected="false">Annual −20%</button>
+          </div>
+        </div>
+
+        <div class="plans">
+          <!-- Plan: Starter -->
+          <article class="plan">
+            <h3>Starter</h3>
+            <p class="muted">For pilots and side-quests.</p>
+            <p class="price"><span class="sym" data-sym>$</span><span data-price="29">29</span><span class="per">/mo</span></p>
+            <ul class="features-list">
+              <li>3 pipelines</li><li>10k events/day</li><li>Community support</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#">Start free</a>
+          </article>
+          <!-- Plan: Team (featured) -->
+          <article class="plan plan-featured">
+            <span class="badge">Most popular</span>
+            <h3>Team</h3>
+            <p class="muted">Production workloads.</p>
+            <p class="price"><span class="sym" data-sym>$</span><span data-price="99">99</span><span class="per">/mo</span></p>
+            <ul class="features-list">
+              <li>Unlimited pipelines</li><li>10M events/day</li><li>SLA + priority support</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="#">Get Team</a>
+          </article>
+          <!-- Plan: Enterprise -->
+          <article class="plan">
+            <h3>Enterprise</h3>
+            <p class="muted">Governed at scale.</p>
+            <p class="price"><span class="sym" data-sym>$</span><span data-price="499">499</span><span class="per">/mo</span></p>
+            <ul class="features-list">
+              <li>Dedicated regions</li><li>Custom policies</li><li>24/7 white-glove</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#">Talk to sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+         ============================================================ -->
+    <section id="proof" class="testimonials" aria-labelledby="proof-title">
+      <div class="container">
+        <span class="eyebrow">/ social.proof</span>
+        <h2 id="proof-title">Operators that shipped faster</h2>
+        <div class="quotes">
+          <figure><blockquote>“Nyra collapsed three internal services into one DSL. Our on-call finally sleeps.”</blockquote><figcaption><b>Priya R.</b> · Staff Data Eng, Helios</figcaption></figure>
+          <figure><blockquote>“The bento UI is the first dashboard our PMs open before Looker. Highest praise.”</blockquote><figcaption><b>Marco V.</b> · Head of Platform, Arcadia</figcaption></figure>
+          <figure><blockquote>“Migrated 14 Airflow DAGs in a weekend. Replay engine paid for the contract by Tuesday.”</blockquote><figcaption><b>Anika S.</b> · VP Data, Northwind</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CTA
+         ============================================================ -->
+    <section class="cta">
+      <div class="container cta-box">
+        <div>
+          <h2>Ship one pipeline this week.</h2>
+          <p>Free tier, instant deploy, no credit card. Bring a CSV — leave with a streaming product.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-accent" href="#pricing">Get started</a>
+          <a class="btn btn-ghost-light" href="#docs">Read the docs</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" id="docs">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand"><span class="brand-mark">N</span><span class="brand-text">NYRA</span></div>
+        <p class="muted">The AI control plane for modern data teams.</p>
+      </div>
+      <div><h4>Product</h4><ul><li><a href="#">Pipelines</a></li><li><a href="#">Metrics</a></li><li><a href="#">Search</a></li><li><a href="#">Policy</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#">About</a></li><li><a href="#">Customers</a></li><li><a href="#">Careers</a></li><li><a href="#">Press</a></li></ul></div>
+      <div><h4>Resources</h4><ul><li><a href="#">Docs</a></li><li><a href="#">Changelog</a></li><li><a href="#">Status</a></li><li><a href="#">Security</a></li></ul></div>
+    </div>
+    <div class="container foot-legal">
+      <span>© <span id="yr"></span> Nyra Labs. All rights reserved.</span>
+      <span>Built for MP025 · Speed Run</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
